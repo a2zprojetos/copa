@@ -1,0 +1,25 @@
+{
+  "version": 2,
+  "functions": {
+    "api/figurinha.js": {
+      "maxDuration": 60
+    }
+  },
+  "rewrites": [
+    {
+      "source": "/api/figurinha",
+      "destination": "/api/figurinha.js"
+    }
+  ],
+  "headers": [
+    {
+      "source": "/(.*)",
+      "headers": [
+        {
+          "key": "X-Content-Type-Options",
+          "value": "nosniff"
+        }
+      ]
+    }
+  ]
+}
